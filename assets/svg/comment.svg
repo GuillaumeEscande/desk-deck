@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="12" fill="#282c34"/>
+  <!-- // slashes large -->
+  <text x="10" y="68" fill="#7f848e" font-family="monospace" font-size="52" font-weight="bold">//</text>
+  <!-- Code lines behind -->
+  <rect x="14" y="20" width="72" height="7" rx="3" fill="#3e4451"/>
+  <rect x="14" y="32" width="55" height="7" rx="3" fill="#3e4451"/>
+  <!-- Label -->
+  <text x="50" y="94" text-anchor="middle" fill="#5c6370" font-family="monospace" font-size="9" font-weight="bold">COMMENT</text>
+</svg>

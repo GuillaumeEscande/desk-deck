@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="12" fill="#282c34"/>
+  <!-- Curved arrow left (undo) -->
+  <path d="M65 30 A25 25 0 1 0 70 60" fill="none" stroke="#61afef" stroke-width="8" stroke-linecap="round"/>
+  <!-- Arrowhead pointing left -->
+  <polygon points="30,22 18,35 42,38" fill="#61afef"/>
+  <!-- Label -->
+  <text x="50" y="94" text-anchor="middle" fill="#5c6370" font-family="monospace" font-size="9" font-weight="bold">UNDO</text>
+</svg>

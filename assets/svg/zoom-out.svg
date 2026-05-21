@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="12" fill="#282c34"/>
+  <!-- Magnifier glass -->
+  <circle cx="42" cy="42" r="24" fill="none" stroke="#e06c75" stroke-width="7"/>
+  <line x1="59" y1="59" x2="82" y2="82" stroke="#e06c75" stroke-width="7" stroke-linecap="round"/>
+  <!-- - inside -->
+  <line x1="32" y1="42" x2="52" y2="42" stroke="#e06c75" stroke-width="5" stroke-linecap="round"/>
+  <!-- Label -->
+  <text x="50" y="98" text-anchor="middle" fill="#5c6370" font-family="monospace" font-size="9" font-weight="bold">ZOOM OUT</text>
+</svg>

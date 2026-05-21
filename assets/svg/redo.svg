@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="12" fill="#282c34"/>
+  <!-- Curved arrow right (redo) -->
+  <path d="M35 30 A25 25 0 1 1 30 60" fill="none" stroke="#98c379" stroke-width="8" stroke-linecap="round"/>
+  <!-- Arrowhead pointing right -->
+  <polygon points="70,22 82,35 58,38" fill="#98c379"/>
+  <!-- Label -->
+  <text x="50" y="94" text-anchor="middle" fill="#5c6370" font-family="monospace" font-size="9" font-weight="bold">REDO</text>
+</svg>

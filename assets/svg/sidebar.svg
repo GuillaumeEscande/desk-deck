@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="12" fill="#282c34"/>
+  <!-- Editor window outline -->
+  <rect x="10" y="15" width="80" height="68" rx="5" fill="none" stroke="#abb2bf" stroke-width="4"/>
+  <!-- Sidebar panel (left, highlighted) -->
+  <rect x="14" y="19" width="24" height="60" rx="3" fill="#61afef" opacity="0.8"/>
+  <!-- Main area lines -->
+  <rect x="44" y="28" width="40" height="6" rx="2" fill="#3e4451"/>
+  <rect x="44" y="39" width="32" height="6" rx="2" fill="#3e4451"/>
+  <rect x="44" y="50" width="36" height="6" rx="2" fill="#3e4451"/>
+  <rect x="44" y="61" width="28" height="6" rx="2" fill="#3e4451"/>
+  <!-- Label -->
+  <text x="50" y="96" text-anchor="middle" fill="#5c6370" font-family="monospace" font-size="9" font-weight="bold">SIDEBAR</text>
+</svg>
